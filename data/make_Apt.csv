@@ -1,0 +1,4 @@
+testId,facility,program,visitDate
+TC001,Tokyo CURA Healthcare Center,Medicare,2025-05-10
+TC002,Hongkong CURA Healthcare Center,Medicaid,2025-05-11
+TC003,Seoul CURA Healthcare Center,None,2025-05-12

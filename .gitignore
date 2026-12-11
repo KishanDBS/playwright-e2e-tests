@@ -10,6 +10,8 @@ node_modules/
 /debug
 /logs
 allure-results/
+allure-report/
+.playwright-mcp/
 test-examples/
 example.*
 *.log

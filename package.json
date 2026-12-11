@@ -11,9 +11,25 @@
   "author": "kishan25133@gmail.com",
   "type": "commonjs",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test:make-apt": "npx playwright test tests/e2e/appointment.spec.ts --project=firefox",
+    "login": "npx playwright test tests/demo/loginValidaton.spec.ts --project=firefox --headed",
+    "demo": "npx playwright test tests/demo/mytest.spec.ts --project=firefox --headed",
+    "mydemo2": "npx playwright test tests/demo/myDemo2.spec.ts --project=firefox --headed",
+    "shoppingcart": "npx playwright test tests/demo/shoppingCartDemo.spec.ts --project=firefox --headed"
+  },
   "devDependencies": {
     "@playwright/test": "^1.63.0",
-    "@types/node": "^26.5.1"
+    "@types/node": "^26.5.1",
+    "allure-playwright": "^3.13.0",
+    "chalk": "^6.0.1",
+    "dotenv": "^18.0.10",
+    "prettier": "^3.9.7",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "csv-parser": "^3.2.1"
   }
 }
