@@ -36,6 +36,10 @@ npx playwright --version
 
 ---
 
+## Jenkins CI
+
+The Jenkins pipeline uses `githubPush()` and runs when GitHub sends a push event for the repository. A local commit alone does not trigger a build; it must be pushed. This requires the Jenkins GitHub plugin and a GitHub repository webhook pointed at `https://<jenkins-url>/github-webhook/`, configured for push events. Run the Jenkins job once after changing the trigger so Jenkins loads it. This triggers for pushes by any author; pull request builds require a multibranch pipeline or separate job configuration.
+
 ## AI self-healing workflow
 
 The custom agents in `.github/agents/` support a staged, human-reviewed workflow. Test execution and failure artifact collection are handled by Playwright; the AI agents analyze or review the evidence.

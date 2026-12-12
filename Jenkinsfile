@@ -11,6 +11,10 @@ pipeline {
     timestamps()
   }
 
+  triggers {
+    githubPush()
+  }
+
   environment {
     CI = 'true'
   }
