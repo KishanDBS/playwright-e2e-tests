@@ -12,7 +12,7 @@
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "test:test:make-apt": "npx playwright test tests/e2e --project=firefox",
+    "test:make-apt": "npx playwright test tests/e2e --project=firefox",
     "login": "npx playwright test tests/demo/loginValidaton.spec.ts --project=firefox --headed",
     "demo": "npx playwright test tests/demo/mytest.spec.ts --project=firefox --headed",
     "mydemo2": "npx playwright test tests/demo/myDemo2.spec.ts --project=firefox --headed",
