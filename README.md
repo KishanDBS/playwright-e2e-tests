@@ -1,4 +1,4 @@
-# AI-Assisted Playwright E2E Testing Framework
+# MCP-Enabled AI-Assisted Playwright E2E Testing Framework
 
 ## Table of contents
 
